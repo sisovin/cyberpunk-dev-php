@@ -1,0 +1,41 @@
+# Composer dependencies
+/vendor/
+
+# Node dependencies
+/node_modules/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IDE files
+*.sublime-workspace
+*.sublime-project
+*.idea/
+*.vscode/
+
+# PHPStorm
+/.phpstorm.meta.php
+
+# Logs and databases
+*.log
+*.sqlite
+*.sqlite3
+*.db
+
+# Environment files
+.env
+.env.*
+
+# Cache
+/cache/
+*.cache
+
+# PHPUnit
+.phpunit.result.cache
+
+# User uploads
+/public/uploads/
+
+# XAMPP specific
+/xamppfiles/
